@@ -1,0 +1,16 @@
+body {
+  height:fit-content;
+  margin: 0;
+  font-family: sans-serif;
+  background-color:rgb(26, 25, 25);
+}
+button {
+  background:transparent;
+  color: black;
+  border: none;
+  font-size: large;
+  cursor: pointer;
+}
+input[type="range"] {
+  accent-color: white;
+}
